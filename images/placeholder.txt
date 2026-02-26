@@ -1,0 +1,11 @@
+/*
+ * E-Commerce Website Images Folder
+ * 
+ * Add your product images here with the following naming convention:
+ * - product-1.jpg, product-2.jpg, etc. for products
+ * - product-placeholder.jpg as a default image
+ * 
+ * Recommended image sizes:
+ * - Product images: 800x800 pixels
+ * - Category images: 400x300 pixels
+ */
